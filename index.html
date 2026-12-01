@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorama 3D: Roblox Studio & Lua</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="studio-header">
+        <div class="logo">
+            <span class="roblox-icon">🟦</span>
+            <h1>Roblox Studio: Memorama Lua</h1>
+        </div>
+        <div class="scoreboard">
+            <div id="player1-box" class="player-box active">
+                <span class="player-name">Jugador 1 (Builder)</span>
+                <span id="score1" class="score">0</span>
+            </div>
+            <div class="turn-indicator" id="turn-text">Turno: Jugador 1</div>
+            <div id="player2-box" class="player-box">
+                <span class="player-name">Jugador 2 (Scripter)</span>
+                <span id="score2" class="score">0</span>
+            </div>
+        </div>
+        <button id="restart-btn" class="studio-btn">🔄 Reiniciar Juego</button>
+    </div>
+
+    <main class="viewport">
+        <!-- Tablero 8x5 = 40 cartas (20 parejas) -->
+        <div id="game-board" class="game-board"></div>
+    </main>
+
+    <!-- Pantalla de Victoria -->
+    <div id="winner-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2 id="winner-title">¡Juego Terminado!</h2>
+            <p id="winner-message"></p>
+            <button id="play-again-btn" class="studio-btn">Jugar otra vez</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
